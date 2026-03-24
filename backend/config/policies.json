@@ -1,0 +1,26 @@
+{
+  "summarize_emails": {
+    "description": "Read and summarise emails — no mutations allowed.",
+    "allowedActions": ["read_email", "list_emails", "extract_text", "summarize"],
+    "highRiskActions": [],
+    "blockedActions": ["send_email", "delete_email", "upload_external", "push_code"]
+  },
+  "send_email": {
+    "description": "Compose and send a single email.",
+    "allowedActions": ["read_email", "compose_email", "send_email"],
+    "highRiskActions": ["send_email"],
+    "blockedActions": ["delete_email", "upload_external", "push_code"]
+  },
+  "push_github": {
+    "description": "Commit and push code to a repository.",
+    "allowedActions": ["read_file", "list_files", "create_commit", "push_code"],
+    "highRiskActions": ["push_code"],
+    "blockedActions": ["delete_email", "send_email", "upload_external"]
+  },
+  "read_calendar": {
+    "description": "Read upcoming calendar events.",
+    "allowedActions": ["list_events", "read_event"],
+    "highRiskActions": [],
+    "blockedActions": ["create_event", "delete_event", "send_email", "push_code"]
+  }
+}
